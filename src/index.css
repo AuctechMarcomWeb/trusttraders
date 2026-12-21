@@ -2,11 +2,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600&display=swap');
 
 :root {
-  --bg: #eef0ef;
-  --ink: #17302a;
-  --green: #17493c;
-  --gold: #a8843f;
-  --vein: #9aa5a1;
+  /* Trust Traders Brand Colors - From Logo */
+  --primary-black: #1a1a1a;
+  --primary-red: #e31e24;
+  --secondary-gray: #9b9b9b;
+  --light-gray: #f5f5f5;
+  --white: #ffffff;
+  
+  /* Theme Colors */
+  --bg: #ffffff;
+  --ink: #1a1a1a;
+  --accent: #e31e24;
+  --secondary: #9b9b9b;
+  --border: #e0e0e0;
+  
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -14,16 +23,16 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #101b18;
-    --ink: #e8ece9;
-    --vein: #52635d;
+    --bg: #1a1a1a;
+    --ink: #f5f5f5;
+    --border: #3a3a3a;
   }
 }
 
 :root[data-theme='dark'] {
-  --bg: #101b18;
-  --ink: #e8ece9;
-  --vein: #52635d;
+  --bg: #1a1a1a;
+  --ink: #f5f5f5;
+  --border: #3a3a3a;
 }
 
 html {

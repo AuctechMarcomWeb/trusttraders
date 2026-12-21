@@ -11,18 +11,18 @@ function Contact() {
           </svg>
           <div>
             <h3>Phone</h3>
-            <p>+91 XXXXX XXXXX</p>
+            <a href="tel:+97336271000" className="contact-link">+973 3627 1000</a>
           </div>
         </div>
         
         <div className="contact-item">
           <svg className="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-            <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-            <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <polyline points="3,4 12,13 21,4" />
           </svg>
           <div>
-            <h3>Address</h3>
-            <p>Your shop address, city</p>
+            <h3>Email</h3>
+            <a href="mailto:info@trusttraders.com" className="contact-link">info@trusttraders.com</a>
           </div>
         </div>
       </div>
